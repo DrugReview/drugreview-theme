@@ -1,0 +1,20 @@
+@import url(drugreview_custom.css);
+
+/* Bilingual language switcher ("English | 中文") */
+#languages.language-links {
+	white-space: nowrap;
+
+	.language-link {
+		padding: 0 4px;
+		color: #0b6e75;
+	}
+
+	.language-link.active {
+		font-weight: 700;
+		color: #07444a;
+	}
+
+	.language-separator {
+		opacity: 0.5;
+	}
+}

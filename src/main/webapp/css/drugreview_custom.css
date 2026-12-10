@@ -1,0 +1,104 @@
+/* DrugReview MedicalCare Theme Styles */
+:root {
+	--dr-primary: #0b6e75;
+	--dr-primary-dark: #074c52;
+	--dr-accent: #14919b;
+	--dr-surface: #f4f9f9;
+	--dr-border: #d9e6e7;
+	--dr-danger: #c0392b;
+	--dr-warning: #d97706;
+	--dr-info: #0284c7;
+}
+
+body.drugreview-medicalcare {
+	background-color: #ffffff;
+	color: #1f2933;
+}
+
+.dr-header {
+	border-bottom: 2px solid var(--dr-primary);
+	background-color: #ffffff;
+}
+
+.dr-nav-bar {
+	background-color: var(--dr-surface);
+	border-top: 1px solid var(--dr-border);
+}
+
+.dr-footer {
+	background-color: var(--dr-surface);
+	border-top: 1px solid var(--dr-border);
+	margin-top: 2rem;
+}
+
+.dr-medical-disclaimer {
+	border-left: 3px solid var(--dr-primary);
+	padding-left: 0.75rem;
+}
+
+/* FDA Safety Recall Severity Badges */
+.dr-badge-recall-i {
+	background-color: var(--dr-danger);
+	color: #ffffff;
+	font-weight: 600;
+	padding: 0.2rem 0.5rem;
+	border-radius: 0.25rem;
+}
+
+.dr-badge-recall-ii {
+	background-color: var(--dr-warning);
+	color: #ffffff;
+	font-weight: 600;
+	padding: 0.2rem 0.5rem;
+	border-radius: 0.25rem;
+}
+
+.dr-badge-recall-iii {
+	background-color: var(--dr-info);
+	color: #ffffff;
+	font-weight: 600;
+	padding: 0.2rem 0.5rem;
+	border-radius: 0.25rem;
+}
+
+/* Human vs Veterinary Scope Badges */
+.dr-badge-human-rx {
+	background-color: var(--dr-primary);
+	color: #ffffff;
+	padding: 0.15rem 0.45rem;
+	border-radius: 0.25rem;
+	font-size: 0.8rem;
+}
+
+.dr-badge-human-otc {
+	background-color: #2f855a;
+	color: #ffffff;
+	padding: 0.15rem 0.45rem;
+	border-radius: 0.25rem;
+	font-size: 0.8rem;
+}
+
+.dr-badge-veterinary {
+	background-color: #9c4221;
+	color: #ffffff;
+	padding: 0.15rem 0.45rem;
+	border-radius: 0.25rem;
+	font-size: 0.8rem;
+}
+
+.dr-vet-warning-banner {
+	background-color: #fff5f5;
+	border: 1px solid #feb2b2;
+	border-left: 4px solid var(--dr-danger);
+	color: #742a2a;
+	padding: 0.75rem 1rem;
+	border-radius: 0.25rem;
+	margin-bottom: 1rem;
+}
+
+#goto-top {
+	position: fixed;
+	right: 1rem;
+	bottom: 1rem;
+	z-index: 100;
+}
